@@ -160,3 +160,48 @@ footer {
     color: #ffee00;
     transform: scale(1.1);
 }
+
+/* ------------------------------------- CARRETE DE FOTOS -------------------------------------------------- */
+
+.carrete {
+    margin-top: 40px;
+}
+
+.carrete-container {
+    margin: 0 auto;
+    width: 70%;
+    height: 450px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #f4f4f4;
+}
+
+.carrete-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carrete-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.carrete-buttons button {
+    padding: 10px 20px;
+    font-family: 'Lexend', sans-serif;
+    font-size: 15px;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.carrete-buttons button:hover {
+    background-color: #333333;
+}
+
