@@ -6,12 +6,10 @@ Proyecto web desarrollado para **EiA Rigging**, empresa especializada en solucio
 
 ## Fets i dades del negoci
 
-* **Nom del negoci:** EiA Rigging
-* **Activitat:** Solucions integrals de rigging, elevació de càrregues, muntatge d'estructures i lloguer d'equipament certificat per a la indústria de l'entreteniment a nivell nacional i internacional.
-* **Ubicació:** Carrer Sant Martí de l'Erm, 11, 08970 Sant Joan Despí, Barcelona
-* **Telèfon de contacte:** +34 600 000 000
-* **Correu electrònic:** info@example.com
-* **Horari d'atenció:** Dilluns a divendres de 09:00 a 18:00 h
+* **Nom del negoci:** EiA Rigging (nom de l'empresa)
+* **Ubicació:** Carrer Sant Martí de l'Erm, 11, 08970 Sant Joan Despí, Barcelona (real)
+* **Telèfon de contacte:** +34 600 000 000 (exemple)
+* **Correu electrònic:** info@example.com (exemple)
 
 ---
 
