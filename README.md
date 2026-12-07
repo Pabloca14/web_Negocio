@@ -17,7 +17,6 @@ Proyecto web desarrollado para **EiA Rigging**, empresa especializada en solucio
 
 * **Perfil a Google Maps:** [Veure ubicació d'EiA Rigging a Google Maps](https://www.google.com/maps/place/EiA+Rigging/@41.3708459,2.0634734,239m)
 * **Instagram oficial:** [@eia_rigging](https://www.instagram.com/eia_rigging/)
-* **Web desplegada en producció (Netlify):** *(Pendent d'afegir l'enllaç final `.netlify.app`)*
 
 ---
 
