@@ -32,3 +32,31 @@ prevButton.addEventListener("click", function () {
 
   imgElement.src = imagenes[indice];
 });
+
+/*----------------------------------- Formulario de WhatsApp ---------------------------*/
+
+const form = document.getElementById('whatsapp-form');
+
+if (form) {
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+
+    const fecha = document.getElementById('fecha').value;
+    const lugar = document.getElementById('lugar').value.trim();
+    const tipo = document.getElementById('tipo').value.trim();
+    const descripcion = document.getElementById('descripcion').value.trim();
+
+    const telefono = '34671853637';
+
+    const mensaje =
+      `Hola, me gustaría solicitar información / presupuesto:\n\n` +
+      `Fecha del evento: ${fecha}\n` +
+      `Lugar del evento: ${lugar}\n` +
+      `Tipo de evento: ${tipo}\n` +
+      `Descripción rápida del trabajo: ${descripcion}`;
+
+    const url = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+
+    window.open(url, '_blank');
+  });
+}
